@@ -1,0 +1,21 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday!</title>
+  <style>
+    body { background-color: pink; }
+    p { color: white; font-size: 36px; }
+    h1 { color: red; }
+  </style>
+</head>
+<body>
+  <h1>Happy Birthday!</h1>
+  <p>
+    Hello! Woow, it's your birthday hahah<br>
+    Hey bHagwaan hahah, happy birthday bunu. I have no other word to say for you hoina aaba<br>
+    feri happy birthday hai
+  </p>
+  <p>Hhahah lol k hereko, I am taller than youuu</p>
+</body>
+</html>
